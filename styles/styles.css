@@ -1,0 +1,53 @@
+.mainContainer {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .first {
+    font-size: 10vh;
+    padding: 60px;
+    border: 1px solid black;
+  }
+  .second {
+    font-size: 10vh;
+    padding: 60px;
+    border: 1px solid black;
+  }
+
+  #streak{
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+  }
+
+  #quitBody {
+    padding: 15px;
+  }
+
+  .quit-footer{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .highlighted-note {
+    background-color: grey;
+    padding: 5px;
+    color: white;
+    border: 1px solid black;
+    border-radius: 40px;
+  }
+
+  .green-note {
+    color: #90EE90;
+  }
+
+  .green-highlighted-note {
+    background-color: green;
+    padding: 5px;
+    color: white;
+    border: 1px solid black;
+    border-radius: 40px;
+  }
